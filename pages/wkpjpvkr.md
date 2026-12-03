@@ -222,12 +222,12 @@ categories: speedrun
 | 200 | Crazy_Gaming61 | 0:03:51 | 2025-10-13 | [link](https://youtu.be/xqrZhgpjHPQ) |
 | 200 | Rubizx | 0:03:51 | 2026-04-17 | [link](https://youtu.be/sHN2u8SbTN4) |
 | 215 | WhicheverMirror | 0:03:52 | 2021-06-29 | [link](https://www.youtube.com/watch?v=GM2xy6YLkmU) |
+| 215 | akr_sm64 | 0:03:52 | 2023-09-29 | [link](https://youtu.be/fS_mhGRRXXU) |
 | 215 | crasyfingers | 0:03:52 | 2019-02-09 | [link](https://www.twitch.tv/videos/377672762) |
 | 215 | zaqwa | 0:03:52 | 2017-09-07 | [link](https://www.youtube.com/watch?v=CrhfO2MdsfY) |
 | 215 | Uvideo | 0:03:52 | 2020-04-15 | [link](https://www.youtube.com/watch?v=fw4wjXq7dOE) |
 | 215 | CarlEmilEx | 0:03:52 | 2017-03-13 | [link](https://youtu.be/Fg0kcSOYfwk) |
 | 215 | JoeyWheeler | 0:03:52 | 2019-07-08 | [link](https://www.youtube.com/watch?v=nxI2jPfBFpI) |
-| 215 | akr_sm64 | 0:03:52 | 2023-09-29 | [link](https://youtu.be/fS_mhGRRXXU) |
 | 215 | SebbyG13 | 0:03:52 | 2024-03-31 | [link](https://youtu.be/qbWdFxuPaJw) |
 | 215 | Mingura666 | 0:03:52 | 2021-04-12 | [link](https://youtu.be/sd02-v4Qxxg) |
 | 215 | FURiOUS | 0:03:52 | 2015-06-19 | [link](https://www.youtube.com/watch?v=qnC1fzT7oXM) |
@@ -242,8 +242,8 @@ categories: speedrun
 | 225 | JustEdd | 0:03:53 | 2024-08-21 | [link](https://www.youtube.com/watch?v=5NhvKGEH12c) |
 | 225 | Keingz7 | 0:03:53 | 2025-12-12 | [link](https://youtu.be/XeV0cMveHfU) |
 | 225 | BLGHAReal | 0:03:53 | 2026-03-20 | [link](https://youtu.be/w4a-P31fC9k) |
-| 236 | ArcadeRiot91 | 0:03:54 | 2023-05-08 | [link](https://youtu.be/m1sm-8HDbtE) |
 | 236 | Echon | 0:03:54 | 2021-12-12 | [link](https://www.twitch.tv/videos/1231252315) |
+| 236 | ArcadeRiot91 | 0:03:54 | 2023-05-08 | [link](https://youtu.be/m1sm-8HDbtE) |
 | 236 | Mr.JacoPbass | 0:03:54 | 2018-05-22 | [link](https://www.youtube.com/watch?v=-58ezFfKTx4) |
 | 236 | Neptunolium | 0:03:54 | 2018-04-10 | [link](https://www.twitch.tv/videos/248653933) |
 | 236 | alpha_ray_burst | 0:03:54 | 2020-12-17 | [link](https://www.twitch.tv/videos/840496035) |
@@ -477,8 +477,8 @@ categories: speedrun
 | 465 | Yamia | 0:04:15 | 2017-04-30 | [link](https://youtu.be/HA1Yd05g2ps) |
 | 465 | nicorasu | 0:04:15 | 2019-12-22 | [link](https://www.twitch.tv/videos/524752526) |
 | 465 | turara32767 | 0:04:15 | 2023-12-23 | [link](https://youtu.be/WyhXU_4OJLQ) |
-| 471 | rockonig | 0:04:16 | 2020-12-23 | [link](https://youtu.be/O0Lij_UoI9g) |
 | 471 | Miriao | 0:04:16 | 2022-05-20 | [link](https://www.youtube.com/watch?v=udVFH9pULmE) |
+| 471 | rockonig | 0:04:16 | 2020-12-23 | [link](https://youtu.be/O0Lij_UoI9g) |
 | 471 | Omar | 0:04:16 | 2017-10-23 | [link](https://drive.google.com/open?id=0B7Fka0gngT4pWHM1dGVlQWQ5RW8) |
 | 471 | barnowl | 0:04:16 | 2017-09-11 | [link](https://www.twitch.tv/videos/174090156) |
 | 471 | bowmiee | 0:04:16 | 2020-01-26 | [link](https://youtu.be/B6L3ZKGoxBI) |
