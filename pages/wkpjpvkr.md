@@ -363,6 +363,7 @@ categories: speedrun
 | 347 | MagicK | 0:04:02 | 2020-05-14 | [link](https://www.youtube.com/watch?v=0LIBMy9gJ3E) |
 | 347 | Thole | 0:04:02 | 2024-12-05 | [link](https://youtu.be/QflKZehSj5M) |
 | 347 | xNonglitch | 0:04:02 | 2025-03-09 | [link](https://youtu.be/nGTIhZlJc9A?si=ks8UPmJoW9bjtccd) |
+| 357 | LucaN64pro | 0:04:03 | 2023-09-30 | [link](https://youtu.be/xM91JV3sCjo?si=17VqJA-QufgcuGce) |
 | 357 | RetroTimes | 0:04:03 | 2022-10-29 | [link](https://www.youtube.com/watch?v=UDCcaGaa8QQ&t=247s) |
 | 357 | milestaills | 0:04:03 | 2022-03-22 | [link](https://www.youtube.com/watch?v=bleipWYjNh4) |
 | 357 | Sariiger | 0:04:03 | 2018-09-06 | [link](https://www.youtube.com/watch?v=rAPoFOouJA8) |
@@ -371,7 +372,6 @@ categories: speedrun
 | 357 | BriGuy13 | 0:04:03 | 2018-02-14 | [link](https://youtu.be/PTfYAIAS0FQ) |
 | 357 | Choigogi | 0:04:03 | 2020-06-07 | [link](https://youtu.be/o-bUc8eabWc) |
 | 357 | LEITHAL | 0:04:03 | 2019-06-14 | [link](https://youtu.be/aPLPluWlSV0) |
-| 357 | LucaN64pro | 0:04:03 | 2023-09-30 | [link](https://youtu.be/xM91JV3sCjo?si=17VqJA-QufgcuGce) |
 | 357 | Finnish2005 | 0:04:03 | 2026-06-27 | [link](https://www.twitch.tv/videos/2806942027) |
 | 367 | nerphblaster27 | 0:04:04 | 2021-11-20 | [link](https://youtu.be/-qx7SQV05HI) |
 | 367 | spsxis | 0:04:04 | 2021-02-22 | [link](https://www.twitch.tv/videos/924856840) |
